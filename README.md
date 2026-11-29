@@ -43,14 +43,23 @@ The course is split into 5 core classes:
 
 ## Getting Started
 
-1. Set up your Python environment:
-   ```bash
-   python3 -m venv .env
-   source .env/bin/activate
-   pip install -r requirements.txt
-   ```
+Install [Python 3.15](https://www.python.org/downloads/) and run these commands from the course repository. If you created `.env` with a different Python version, rename that directory first.
 
-2. Launch Jupyter Notebook:
-   ```bash
-   jupyter notebook
-   ```
+**macOS and Linux**
+
+```bash
+python3.15 -m venv .env
+source .env/bin/activate
+python -m pip install -r requirements.txt
+python -m notebook
+```
+
+On an Intel Mac, one dependency builds from source. If you need a compiler, run `xcode-select --install` to install [Apple's Command Line Tools](https://developer.apple.com/documentation/xcode/installing-the-command-line-tools).
+
+**Windows (PowerShell)**
+
+```powershell
+py -3.15 -m venv .env
+.\.env\Scripts\python.exe -m pip install -r requirements.txt
+.\.env\Scripts\python.exe -m notebook
+```
