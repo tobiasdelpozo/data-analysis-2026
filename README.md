@@ -1,7 +1,12 @@
 # Data Analysis and Regression 2026
 **5th Year MSFM Course Materials**
 
-Welcome to the 2026 iteration of the Data Analysis and Regression course. This repository contains the Jupyter Notebooks for all 5 classes, as well as the accompanying homework assignments.
+Welcome to the 2026 iteration of the Data Analysis and Regression course. The Week 1 materials are available below.
+
+- [Class 1 notebook](class/notebooks/class_1.ipynb)
+- [Homework 1 (PDF)](homework/homework_1/questions/homework_1.pdf)
+- [Homework 1 template (LaTeX)](homework/homework_1/questions/homework_1.tex)
+- [Homework 1 data](homework/homework_1/questions/homework_1_data.csv)
 
 ## Course Structure & Syllabus
 

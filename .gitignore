@@ -1,6 +1,11 @@
 # macOS
 .DS_Store
 
+# Course materials held locally for future release
+/class/notebooks/class_[2-5].ipynb
+/homework/homework_[2-5]/
+/homework/homework_*/solutions/
+
 # Byte-compiled / optimized / DLL files
 __pycache__/
 *.py[codz]
