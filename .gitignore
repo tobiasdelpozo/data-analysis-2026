@@ -243,3 +243,6 @@ __marimo__/
 *.synctex.gz
 *.toc
 *.vrb
+
+# Grading rubrics (local only, not for the class repo)
+homework/rubrics/

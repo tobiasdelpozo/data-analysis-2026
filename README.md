@@ -31,8 +31,8 @@ The course is split into 5 core classes:
    - Time Series: Stationarity, AR models, ARIMA, GARCH
 
 4. **Class 4: Curve Fitting**
-   - Basis Functions (Polynomials, Splines, Gaussian/Lognormal RBFs)
-   - Yield Curve Application (Nelson-Siegel / Svensson)
+   - Basis Functions (Polynomials, Splines, Gaussian RBFs)
+   - Curve Fitting: In-Sample vs Out-of-Sample
    - Logistic Regression
 
 5. **Class 5: Other Data Analysis Techniques (Machine Learning)**
