@@ -1,12 +1,22 @@
 # Data Analysis and Regression 2026
 **5th Year MSFM Course Materials**
 
-Welcome to the 2026 iteration of the Data Analysis and Regression course. The Week 1 materials are available below.
+Welcome to the 2026 iteration of the Data Analysis and Regression course.
+
+## Week 1
 
 - [Class 1 notebook](class/notebooks/class_1.ipynb)
 - [Homework 1 (PDF)](homework/homework_1/questions/homework_1.pdf)
 - [Homework 1 template (LaTeX)](homework/homework_1/questions/homework_1.tex)
 - [Homework 1 data](homework/homework_1/questions/homework_1_data.csv)
+
+## Week 2
+
+- [Class 2 notebook](class/notebooks/class_2.ipynb)
+- [Homework 2 (PDF)](homework/homework_2/questions/homework_2.pdf)
+- [Homework 2 template (LaTeX)](homework/homework_2/questions/homework_2.tex)
+
+Homework 2 is due Tuesday, December 15, 2026 at 6:00 p.m. Chicago time.
 
 ## Course Structure & Syllabus
 
