@@ -18,6 +18,14 @@ Welcome to the 2026 iteration of the Data Analysis and Regression course.
 
 Homework 2 is due Tuesday, December 15, 2026 at 6:00 p.m. Chicago time.
 
+## Week 3
+
+- [Class 3 notebook](class/notebooks/class_3.ipynb)
+- [Homework 3 (PDF)](homework/homework_3/questions/homework_3.pdf)
+- [Homework 3 template (LaTeX)](homework/homework_3/questions/homework_3.tex)
+
+Homework 3 is due Tuesday, December 22, 2026 at 6:00 p.m. Chicago time.
+
 ## Course Structure & Syllabus
 
 The course is split into 5 core classes:
