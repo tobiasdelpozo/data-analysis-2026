@@ -26,6 +26,14 @@ Homework 2 is due Tuesday, December 15, 2026 at 6:00 p.m. Chicago time.
 
 Homework 3 is due Tuesday, December 22, 2026 at 6:00 p.m. Chicago time.
 
+## Week 4
+
+- [Class 4 notebook](class/notebooks/class_4.ipynb)
+- [Homework 4 (PDF)](homework/homework_4/questions/homework_4.pdf)
+- [Homework 4 template (LaTeX)](homework/homework_4/questions/homework_4.tex)
+
+Homework 4 is due Sunday, December 27, 2026 at 6:00 p.m. Chicago time.
+
 ## Course Structure & Syllabus
 
 The course is split into 5 core classes:
