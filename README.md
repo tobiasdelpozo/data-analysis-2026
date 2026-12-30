@@ -34,6 +34,14 @@ Homework 3 is due Tuesday, December 22, 2026 at 6:00 p.m. Chicago time.
 
 Homework 4 is due Sunday, December 27, 2026 at 6:00 p.m. Chicago time.
 
+## Week 5
+
+- [Class 5 notebook](class/notebooks/class_5.ipynb)
+- [Homework 5 (PDF)](homework/homework_5/questions/homework_5.pdf)
+- [Homework 5 template (LaTeX)](homework/homework_5/questions/homework_5.tex)
+
+Homework 5 is due Wednesday, January 6, 2027 at 6:00 p.m. Chicago time.
+
 ## Course Structure & Syllabus
 
 The course is split into 5 core classes:
@@ -63,8 +71,10 @@ The course is split into 5 core classes:
 
 5. **Class 5: Other Data Analysis Techniques (Machine Learning)**
    - Principal Component Analysis (PCA)
+   - Linear Discriminant Analysis (LDA)
+   - Principal Component Regression (PCR)
    - Trees, Bagging, Random Forests, Boosting
-   - Random Forest Feature Importance (Permutation & Gini)
+   - Random Forest Feature Importance (Permutation)
    - Clustering (K-means, DBSCAN)
 
 ## Getting Started
